@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+
+# Node / build
+node_modules/
+**/node_modules/
+dist/
+build/
+*.log
+
+# Env / secrets
+.env
+*.env
+backend/.env
+
+# Local runtime data (do not commit personal mail data)
+backend/data/
+
+# Local app state
+*.sqlite
+*.db
+*.db-wal
+*.db-shm
+
+# Editor
+.vscode/
+.idea/
